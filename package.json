@@ -1,5 +1,5 @@
 {
-  "name": "open-docs-mcp",
+  "name": "@iflow-mcp/open-docs-mcp",
   "version": "1.0.3",
   "description": "open-source MCP implementation of cursor docs functionality",
   "author": "askme765cs@yahoo.com",
